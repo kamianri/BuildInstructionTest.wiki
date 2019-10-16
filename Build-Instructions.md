@@ -1,3 +1,5 @@
 # Prerequisites
-
-You'll need VS 2015 to build Visual Studio Extension for Lua for VS 2015.
+* JDK 1.8
+* Eclipse IDE for RCP (https://www.eclipse.org/downloads/)
+* Git
+* Maven 3.3.9 (https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.3.9/)
