@@ -7,7 +7,7 @@
 1. Clone project (git clone https://github.com/cslunlv/MetCalc.git) //주소 차후 변경
 2. Import projects in Eclipse
 * [File] > [Import] > [General] > [Existing Projects into Workspace]
-* 5 items as below (아래 5개 항목 선택하여 가져오기)
+* Select 5 items as below
 ![](https://user-images.githubusercontent.com/20448663/66965875-44db1c80-f049-11e9-952a-1f9274967459.png)
 # Debug with Eclipse IDE
 # Build
