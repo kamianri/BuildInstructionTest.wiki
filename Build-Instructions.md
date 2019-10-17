@@ -14,3 +14,6 @@
 2. In [Overview] tab, Click [Testing] > [Launch an Eclipse application]
 + Click [Testing] > [Launch an Eclipse application in Debug mode] for running debug mode
 # Build
+1. Turn on command prompt
+2. Go to the [workspace] > [project] > [com.epri]
+3. type the "mvn clean verify" for building a project
