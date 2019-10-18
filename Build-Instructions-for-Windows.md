@@ -16,7 +16,7 @@
 1. Open [com.epri.metric_calculator.product] > [com.epri.metric_calculator.product]
 2. In [Overview] tab, Click [Testing] > [Launch an Eclipse application]
 + Click [Testing] > [Launch an Eclipse application in Debug mode] for running debug mode
-# Build
+# How to Build
 ```
 cd Workspace\Project\com.epri
 mvn clean verify
