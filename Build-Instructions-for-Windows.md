@@ -1,6 +1,8 @@
 # Prerequisites
 * [JDK 1.8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
-
+* [Eclipse IDE for RCP](https://www.eclipse.org/downloads/packages/release/2019-06/r/eclipse-ide-rcp-and-rap-developers)
+* [Git](https://git-scm.com/download/win)
+* [Maven 3.3.9](https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.3.9/)
 # Build Environment
 1. Clone project (git clone https://github.com/cslunlv/MetCalc.git) //The git address should be updated
 2. Import projects in Eclipse
