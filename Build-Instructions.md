@@ -4,7 +4,7 @@
 * Git
 * Maven 3.3.9 (https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.3.9/)
 # Build Environment
-1. Clone project (git clone https://github.com/cslunlv/MetCalc.git) //주소 차후 변경
+1. Clone project (git clone https://github.com/cslunlv/MetCalc.git) //The git address should be 
 2. Import projects in Eclipse
 + [File] > [Import] > [General] > [Existing Projects into Workspace]
 + Select 5 items as below
