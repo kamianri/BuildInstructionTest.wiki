@@ -6,12 +6,17 @@
 # Build Environment
 1. Clone project 
 ```
-+ git clone https://github.com/cslunlv/MetCalc.git //The git address should be changed
+git clone https://github.com/cslunlv/MetCalc.git //The git address should be changed
 ```
 2. Import projects in Eclipse
-+ [File] > [Import] > [General] > [Existing Projects into Workspace]
-+ Select 5 items as below
-![](https://user-images.githubusercontent.com/20448663/66965875-44db1c80-f049-11e9-952a-1f9274967459.png)
+    + [File] > [Import] > [General] > [Existing Projects into Workspace]
+    + Select 5 items as below
+        + com.epri
+        + com.epri.metric_calculator
+        + com.epri.metric_calculator.configuration
+        + com.epri.metric_calculator.feature
+        + com.epri.metric_calculator.product
+    ![](https://user-images.githubusercontent.com/20448663/66965875-44db1c80-f049-11e9-952a-1f9274967459.png)
 # Debug with Eclipse IDE
 1. Open [com.epri.metric_calculator.product] > [com.epri.metric_calculator.product]
 2. In [Overview] tab, Click [Testing] > [Launch an Eclipse application]
