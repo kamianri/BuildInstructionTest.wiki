@@ -5,7 +5,9 @@
 * [Maven 3.3.9](https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.3.9/)
 # Build Environment
 1. Clone project 
-+ git clone https://github.com/cslunlv/MetCalc.git //The git address should be updated
+```
++ git clone https://github.com/cslunlv/MetCalc.git //The git address should be changed
+```
 2. Import projects in Eclipse
 + [File] > [Import] > [General] > [Existing Projects into Workspace]
 + Select 5 items as below
@@ -15,6 +17,7 @@
 2. In [Overview] tab, Click [Testing] > [Launch an Eclipse application]
 + Click [Testing] > [Launch an Eclipse application in Debug mode] for running debug mode
 # Build
-1. Turn on command prompt
-2. Go to the [workspace] > [project] > [com.epri]
-3. type the "mvn clean verify" for building a project
+```
+cd Workspace\Project\com.epri
+mvn clean verify
+```
