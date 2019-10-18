@@ -10,13 +10,33 @@ git clone https://github.com/cslunlv/MetCalc.git //The git address should be cha
 ```
 2. Import projects in Eclipse
     + [File] > [Import] > [General] > [Existing Projects into Workspace]
-    + Click [Select All]
-    ![](https://user-images.githubusercontent.com/20448663/66965875-44db1c80-f049-11e9-952a-1f9274967459.png)
+    + Select the root directory
+    + Enable the 'Search for nested project'
+    + Enable the 'Copy projects into workspace' 
+    + Select the 5 items as below
+        + com.epri
+        + com.epri.metric_calculator
+        + com.epri.metric_calculator.configuration
+        + com.epri.metric_calculator.feature
+        + com.epri.metric_calculator.product
 # Debug with Eclipse IDE
-1. Open [com.epri.metric_calculator.product] > [com.epri.metric_calculator.product]
-2. In the [Overview] tab, click [Testing] > [Launch an Eclipse application in Debug mode]
+1. Open the 'com.epri.metric_calculator.product' in the project explorer
+2. Open the 'com.epri.metric_calculator.product' file
+3. Click the [Overview] tab
+4. Click the [Launch an Eclipse application in Debug mode]
+5. Click the [Continue] on the Validation dialog
+6. If 'Launch Error' dialog is showing, close the Launch Error dialog
+7. Go to the [Run] > [Debug Configurations]
+8. Click the [Plug-ins] tab
+9. Click the [Add Required Plug-ins]
+10. Click the [Debug]
 # How to Build
+1. Open the Terminal
+2. Go to the 'com.epri' project folder as below
 ```
 cd Workspace\Project\com.epri
+```
+3. Enter the build command
+```
 mvn clean verify
 ```
