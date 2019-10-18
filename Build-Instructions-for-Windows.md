@@ -19,8 +19,7 @@ git clone https://github.com/cslunlv/MetCalc.git //The git address should be cha
     ![](https://user-images.githubusercontent.com/20448663/66965875-44db1c80-f049-11e9-952a-1f9274967459.png)
 # Debug with Eclipse IDE
 1. Open [com.epri.metric_calculator.product] > [com.epri.metric_calculator.product]
-2. In [Overview] tab, Click [Testing] > [Launch an Eclipse application]
-+ Click [Testing] > [Launch an Eclipse application in Debug mode] for running debug mode
+2. In [Overview] tab, Click [Testing] > [Launch an Eclipse application in Debug mode] for running debug mode
 # How to Build
 ```
 cd Workspace\Project\com.epri
