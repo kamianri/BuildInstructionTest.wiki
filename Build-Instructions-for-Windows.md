@@ -21,7 +21,7 @@ git clone https://github.com/cslunlv/MetCalc.git //The git address should be cha
         + com.epri.metric_calculator.product
 # Debug with Eclipse IDE
 1. Open the 'com.epri.metric_calculator.product' in the project explorer
-2. Open the 'com.epri.metric_calculator.product' file
+2. Open the 'com.epri.metric_calculator.product'
 3. Click the [Overview] tab
 4. Click the [Launch an Eclipse application in Debug mode]
 5. Click the [Continue] on the Validation dialog
@@ -42,7 +42,18 @@ mvn clean verify
 3. Click the [Plug-ins] tab
 4. Click the [Add Required Plug-ins]
 5. Click the [Debug]
-## mvn
+## Build failed
 If you see 'mvn is not recognized as an internal or external command...' when trying mvn build.
-Open `Control Panel` → `System and Security` → `System` → `Advanced system settings` and add a system variable 
+Open `Control Panel` → `System and Security` → `System` → `Advanced system settings` and add a system variable `mvn install path\bin` to `Path`
 ## Splash window is not showing
+If you can't see the 'Splash window' when trying to launch the OpenMetCalc.
+1. Open the 'com.epri.metric_calculator' in the project explorer
+2. Open the 'plugin.xml'
+3. Click the [Extensions] tab
+4. Right-click on the [org.eclipse.ui.splashHandlers]
+5. New > [splashHandlerProductBinding]
+6. Put in the splashId, productId as below
+```
+splashId : com.epri.metric_calculator.splashHandlers.interactive
+productId : com.epri.metric_calculator.product
+```
