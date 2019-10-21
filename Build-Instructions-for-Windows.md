@@ -25,11 +25,6 @@ git clone https://github.com/cslunlv/MetCalc.git //The git address should be cha
 3. Click the [Overview] tab
 4. Click the [Launch an Eclipse application in Debug mode]
 5. Click the [Continue] on the Validation dialog
-6. If 'Launch Error' dialog is showing, close the Launch Error dialog
-7. Go to the [Run] > [Debug Configurations]
-8. Click the [Plug-ins] tab
-9. Click the [Add Required Plug-ins]
-10. Click the [Debug]
 # How to Build
 1. Open the Terminal
 2. Go to the 'com.epri' project folder as below
@@ -40,3 +35,14 @@ cd Workspace\Project\com.epri
 ```
 mvn clean verify
 ```
+# Troubleshooting
+## Launch Error dialog is showing
+1. If 'Launch Error' dialog is showing, close the Launch Error dialog
+2. Go to the [Run] > [Debug Configurations]
+3. Click the [Plug-ins] tab
+4. Click the [Add Required Plug-ins]
+5. Click the [Debug]
+## mvn
+If you see 'mvn is not recognized as an internal or external command...' when trying mvn build.
+Open `Control Panel` → `System and Security` → `System` → `Advanced system settings` and add a system variable 
+## Splash window is not showing
